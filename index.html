@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="portfolio, design, projects"/>
+    <title>Sophie Johnston | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Google Fonts for a Cute & Formal Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Your Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-default">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Sophie Johnston</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-list" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" d="M2.5 11.5A.5.5 0 0 1 3 11h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 3 7h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 3 3h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z" /></svg>
+                <span class="menu"> Menu</span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto"> <!-- ms-auto pushes links neatly to the right -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+	
+    <!-- Hero Banner -->
+    <div class="jumbotron text-center">
+        <div class="container">
+            <h2>Sophie Johnston | Data Science and Cartography Student</h2>
+            <p>Welcome to my portfolio! Explore my projects and learn more about my work in data science and cartography.</p>
+    </div>
+	
+    <!-- 3-Column Portfolio Grid -->
+    <div class="container my-5">
+        <div class="row g-4"> <!-- g-4 adds clean spacing between cards -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <!-- 1. Paste your link here so clicking the image opens your StoryMap -->
+                    <a href="https://storymaps.arcgis.com/stories/96a0e8d70b254886a81dbc569a75b5f7" target="_blank" rel="noopener noreferrer">
+                        <img class="card-img-top" src="assets/project1.png" alt="ArcGIS StoryMap preview">
+                    </a>
+                    <div class="card-body">
+                        <h4 class="card-title">Greatness Origin Stories</h4>
+                        <p class="card-text">This story map explores the origins of greatness in the top NFL players of 2025 through the lens of cartography and data visualization.</p>
+                        <!-- 2. Paste your link here too so clicking the button opens your StoryMap -->
+                        <a href="https://storymaps.arcgis.com/stories/96a0e8d70b254886a81dbc569a75b5f7" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View StoryMap</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <a href="https://storymaps.arcgis.com/stories/f40862a9d7424934a5e100f8fbfc2918">
+                        <img class="card-img-top" src="assets/project2.png" alt="Project 2 description">
+                    </a>
+                    <div class="card-body">
+                        <h4 class="card-title">The Historic Life at Madison</h4>
+                        <p class="card-text">This guided map tour delves into the rich history and cultural significance of Madison, Wisconsin.</p>
+                        <a href="https://storymaps.arcgis.com/stories/f40862a9d7424934a5e100f8fbfc2918" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Map Tour</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <a href="https://console.mapbox.com/studio/styles/johnston23/cmw5djq7101zp01qsgcgx68sl/edit/#10.23/43.055/-89.4106">
+                        <img class="card-img-top" src="assets/project3.png" alt="Project 3 description">
+                    </a>
+                    <div class="card-body">
+                        <h4 class="card-title">Styled Tileset</h4>
+                        <p class="card-text">A visually appealing tileset designed for custom map styling.</p>
+                        <a href="https://console.mapbox.com/studio/styles/johnston23/cmw5djq7101zp01qsgcgx68sl/edit/#10.23/43.055/-89.4106" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Tileset</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="text/javascript" src="lib/jquery-3.5.1.min.js"></script>
+    <script type="text/javascript" src="lib/bootstrap.min.js"></script>
+</body>
+
+</html>
