@@ -1,0 +1,94 @@
+/* Overall Page & Typography */
+body {
+    background-color: #fdfbf9; /* Warm cream background */
+    color: #3a3238;            /* Soft charcoal-plum text */
+    font-family: 'Quicksand', sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    color: #4a3540;
+}
+
+/* Navbar */
+.navbar-default {
+    background-color: #ffffff;
+    border-bottom: 1px solid #f0e6e8;
+    padding: 1rem 2rem;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #9e5a6e !important; /* Muted dusty rose */
+}
+
+.nav-link {
+    color: #5c4d54 !important;
+    font-weight: 500;
+    margin-left: 1rem;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #9e5a6e !important;
+}
+
+/* Hero Banner (Jumbotron) */
+.jumbotron {
+    background: linear-gradient(135deg, #f9eff2 0%, #f3e9f1 100%);
+    padding: 4.5rem 1.5rem;
+    border-bottom: 1px solid #eadbe0;
+    margin-bottom: 2rem;
+}
+
+.jumbotron h2 {
+    font-size: 2.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.jumbotron p {
+    font-size: 1.15rem;
+    color: #6e5d65;
+}
+
+/* Portfolio Cards */
+.card {
+    border: 1px solid #efe4e8;
+    border-radius: 16px; /* Soft rounded corners */
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(74, 53, 64, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px); /* Gentle lift on hover */
+    box-shadow: 0 12px 24px rgba(74, 53, 64, 0.1);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover; /* Keeps all thumbnail images the exact same height */
+}
+
+.card-body {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* Pill-Shaped Formal Buttons */
+.btn-primary {
+    background-color: #9e5a6e;
+    border-color: #9e5a6e;
+    border-radius: 50px; /* Pill shape */
+    padding: 0.45rem 1.4rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #7d4354;
+    border-color: #7d4354;
+}
