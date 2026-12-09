@@ -1,0 +1,13 @@
+body{
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+iframe{
+    height:400px;
+}
+.background-item img.fill {
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    background-color: #FFF5F8; /* Soft pastel pink so any side borders blend in */
+}
